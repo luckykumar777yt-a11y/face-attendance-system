@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport"
+        content="width=device-width, initial-scale=1.0">
+  <title>College Attendance System</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<header class="topbar">
+  <div>
+    <h2>FACE ATTENDANCE</h2>
+    <p>College Management System</p>
+  </div>
+  <span class="admin">ADMIN</span>
+</header>
+
+<main class="container">
+
+  <section class="welcome">
+    <div>
+      <h1>Dashboard</h1>
+      <p>Welcome to Attendance Management</p>
+    </div>
+    <div id="today"></div>
+  </section>
+
+  <section class="department">
+    <label>Select Department</label>
+    <select id="department">
+      <option>BSc IT</option>
+      <option>MSc IT</option>
+      <option>BCA</option>
+      <option>BSc CS</option>
+      <option>Other</option>
+    </select>
+  </section>
+
+  <section class="stats">
+
+    <div class="card">
+      <p>Total Strength</p>
+      <h2 id="total">120</h2>
+    </div>
+
+    <div class="card present">
+      <p>Present Today</p>
+      <h2 id="present">98</h2>
+    </div>
+
+    <div class="card absent">
+      <p>Absent Today</p>
+      <h2 id="absent">22</h2>
+    </div>
+
+    <div class="card session">
+      <p>Current Session</p>
+      <h2>Morning</h2>
+    </div>
+
+  </section>
+
+  <section class="recognition">
+    <h3>Recently Recognised Student</h3>
+
+    <div class="student">
+      <div class="avatar">👤</div>
+
+      <div class="student-info">
+        <h3 id="studentName">Waiting for Recognition</h3>
+        <p id="regNo">Register Number: --</p>
+        <p id="studentDept">Department: --</p>
+        <p id="studentYear">Year: --</p>
+      </div>
+
+      <span class="status" id="status">
+        Waiting
+      </span>
+    </div>
+
+    <p class="note">
+      Sample interface only. Recognition will be
+      connected in Phase 3.
+    </p>
+  </section>
+
+  <section class="recent">
+    <h3>Recent Check-ins</h3>
+
+    <div class="table-wrap">
+      <table>
+        <thead>
+          <tr>
+            <th>Name</th>
+            <th>Register No</th>
+            <th>Time</th>
+            <th>Status</th>
+          </tr>
+        </thead>
+        <tbody id="recentList">
+        </tbody>
+      </table>
+    </div>
+  </section>
+
+</main>
+
+<footer>
+  <p>College Face Recognition Attendance System</p>
+  <p>Developed by BSc IT Students</p>
+</footer>
+
+<script src="script.js"></script>
+
+</body>
+</html>
